@@ -1,0 +1,7 @@
+/download/koera-vpn-windows https://github.com/Brkgndzz/koera-site/releases/latest/download/KoeraVPN.exe 302
+/download/koera-vpn-android https://github.com/Brkgndzz/koera-site/releases/latest/download/KoeraVPN.apk 302
+/download/* /agora/?yakinda#indir 302
+/app /agora/?yakinda 302
+/app/* /agora/?yakinda 302
+/koera /  301
+/koera/* /:splat 301
